@@ -1,0 +1,1257 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset=utf8>
+  <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <style>
+    :root {
+      color-scheme: light;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px)
+    }
+
+    html {
+      scroll-padding-top: env(safe-area-inset-top, 0px)
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font: 14px -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fff;
+      color: #000
+    }
+
+    img {
+      max-width: 100%
+    }
+
+    [hidden]:not([hidden=until-found i]) {
+      display: none !important
+    }
+  </style>
+</head>
+
+<body>
+  <title>Rohit Sharma</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    /* Layout concept: a night-shift security console. Radar sweep is the one bold moment; everything else stays quiet, ink-blue with a single amber signal. All motion is CSS keyframes and scroll-driven animation, no JavaScript. */
+    :root {
+      --bg: #0A0F1E;
+      --surface: #111832;
+      --surface-deep: #070B16;
+      --line: #232D4D;
+      --fg: #E9EDFA;
+      --muted: #9AA5C6;
+      --accent: #FFB020;
+      --accent-soft: rgba(255, 176, 32, 0.14);
+      --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      color-scheme: dark;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--font-display);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    .k-gutter {
+      padding-left: max(16px, env(safe-area-inset-left, 0px));
+      padding-right: max(16px, env(safe-area-inset-right, 0px));
+    }
+
+    .k-fg {
+      color: var(--fg);
+    }
+
+    .k-muted {
+      color: var(--muted);
+    }
+
+    .k-accent {
+      color: var(--accent);
+    }
+
+    .k-surface {
+      background-color: var(--surface);
+    }
+
+    .k-line-b {
+      border-color: var(--line);
+    }
+
+    .k-mono {
+      font-family: var(--font-mono);
+    }
+
+    .k-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .k-eyebrow::before {
+      content: "";
+      width: 2rem;
+      height: 1px;
+      background: var(--accent);
+      transform-origin: left;
+      animation: wipe 2.4s ease-in-out infinite alternate;
+    }
+
+    /* ---------- Keyframes ---------- */
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(46px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes blip {
+
+      0%,
+      100% {
+        opacity: .3;
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 176, 32, 0);
+      }
+
+      4% {
+        opacity: 1;
+        transform: scale(1.7);
+        box-shadow: 0 0 0 8px rgba(255, 176, 32, .25);
+      }
+
+      32% {
+        opacity: .35;
+        transform: scale(1);
+        box-shadow: 0 0 0 14px rgba(255, 176, 32, 0);
+      }
+    }
+
+    @keyframes marquee {
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes drift {
+      to {
+        background-position: 48px 48px, 48px 48px;
+      }
+    }
+
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+
+      to {
+        width: 37ch;
+      }
+    }
+
+    @keyframes caret {
+      50% {
+        border-right-color: transparent;
+      }
+    }
+
+    @keyframes typeloop {
+      0% {
+        width: 0;
+      }
+
+      38% {
+        width: 15ch;
+      }
+
+      78% {
+        width: 15ch;
+      }
+
+      92%,
+      100% {
+        width: 0;
+      }
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: .15;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @keyframes grow {
+      from {
+        transform: scaleY(0.04);
+      }
+
+      to {
+        transform: scaleY(1);
+      }
+    }
+
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(.3);
+        opacity: .85;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 0;
+      }
+    }
+
+    @keyframes breathe {
+
+      0%,
+      100% {
+        transform: scale(.92);
+        opacity: .85;
+      }
+
+      50% {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+    }
+
+    @keyframes ln {
+      0% {
+        opacity: 0;
+        transform: translateX(-10px);
+      }
+
+      5% {
+        opacity: 1;
+        transform: none;
+      }
+
+      88% {
+        opacity: 1;
+        transform: none;
+      }
+
+      96%,
+      100% {
+        opacity: 0;
+        transform: none;
+      }
+    }
+
+    @keyframes shimmer {
+      from {
+        background-position: 150% 0;
+      }
+
+      to {
+        background-position: -50% 0;
+      }
+    }
+
+    @keyframes nudge {
+
+      0%,
+      100% {
+        transform: translateX(0);
+      }
+
+      50% {
+        transform: translateX(6px);
+      }
+    }
+
+    @keyframes node-ping {
+      0% {
+        box-shadow: 0 0 0 0 rgba(255, 176, 32, .6);
+      }
+
+      100% {
+        box-shadow: 0 0 0 14px rgba(255, 176, 32, 0);
+      }
+    }
+
+    @keyframes wipe {
+      from {
+        transform: scaleX(.3);
+      }
+
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    /* ---------- Hero ---------- */
+    .k-rise {
+      animation: rise .85s cubic-bezier(.2, .7, .2, 1) both;
+      animation-delay: var(--d, 0ms);
+    }
+
+    .k-ltr {
+      display: inline-block;
+      animation: rise .8s cubic-bezier(.2, .7, .2, 1) both;
+      animation-delay: calc(var(--i) * 70ms + 150ms);
+    }
+
+    .k-grid-bg {
+      background-image:
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 48px 48px;
+      opacity: .55;
+      animation: drift 24s linear infinite;
+      -webkit-mask-image: radial-gradient(ellipse at 35% 40%, #000 15%, transparent 72%);
+      mask-image: radial-gradient(ellipse at 35% 40%, #000 15%, transparent 72%);
+      pointer-events: none;
+    }
+
+    .k-typed {
+      display: block;
+      width: 37ch;
+      max-width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid var(--accent);
+      animation: typing 2.8s steps(37, end) .9s both, caret .8s step-end 3.7s infinite;
+    }
+
+    /* Radar */
+    .k-cross {
+      background:
+        linear-gradient(var(--line), var(--line)) center / 1px 100% no-repeat,
+        linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat;
+    }
+
+    .k-sweep {
+      background: conic-gradient(from 0deg, transparent 0deg, transparent 280deg, rgba(255, 176, 32, .5) 360deg);
+      animation: spin 5s linear infinite;
+    }
+
+    .k-radar {
+      background: radial-gradient(circle, rgba(255, 176, 32, .06), transparent 65%);
+      border-radius: 9999px;
+    }
+
+    .k-blip {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transform: translate(-4px, -4px);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--fg);
+    }
+
+    .k-blip i {
+      display: block;
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background: var(--accent);
+      animation: blip 5s ease-out infinite;
+      animation-delay: var(--t);
+    }
+
+    /* ---------- Marquee ---------- */
+    .k-marquee {
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+
+    .k-track {
+      animation: marquee 34s linear infinite;
+    }
+
+    .k-marquee:hover .k-track {
+      animation-play-state: paused;
+    }
+
+    /* ---------- Scroll reveal (scroll-driven, no JS) ---------- */
+    @supports (animation-timeline: view()) {
+      .reveal {
+        animation: reveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 38%;
+      }
+
+      .k-tl-line {
+        animation: grow linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 62%;
+      }
+    }
+
+    .k-tl-line {
+      position: absolute;
+      left: 7px;
+      top: 8px;
+      bottom: 8px;
+      width: 1px;
+      transform-origin: top;
+      background: linear-gradient(var(--accent), var(--line));
+    }
+
+    .k-node {
+      position: absolute;
+      top: 9px;
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      border: 2px solid var(--accent);
+      background: var(--bg);
+    }
+
+    .k-node-now {
+      background: var(--accent);
+      animation: node-ping 2s ease-out infinite;
+    }
+
+    /* ---------- Cards ---------- */
+    .k-card {
+      background-color: var(--surface);
+      border: 1px solid var(--line);
+      transition: transform .35s cubic-bezier(.2, .7, .2, 1), border-color .35s, box-shadow .35s;
+    }
+
+    .k-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: 0 18px 40px -18px rgba(255, 176, 32, .35);
+    }
+
+    .k-card .k-bar {
+      display: block;
+      height: 2px;
+      width: 28px;
+      background: var(--accent);
+      transition: width .45s cubic-bezier(.2, .7, .2, 1);
+    }
+
+    .k-card:hover .k-bar {
+      width: 100%;
+    }
+
+    .k-chip {
+      background-color: var(--surface);
+      background-image: linear-gradient(100deg, transparent 40%, rgba(255, 176, 32, .2) 50%, transparent 60%);
+      background-size: 250% 100%;
+      background-repeat: no-repeat;
+      border: 1px solid var(--line);
+      animation: shimmer 4.5s linear infinite;
+      animation-delay: calc(var(--i) * .4s);
+      transition: border-color .3s, transform .3s;
+    }
+
+    .k-chip:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    /* ---------- Terminal ---------- */
+    .k-term {
+      background: var(--surface-deep);
+      border: 1px solid var(--line);
+    }
+
+    .k-ln {
+      animation: ln 14s ease infinite both;
+      animation-delay: calc(var(--i) * 1.4s);
+    }
+
+    .k-cursor {
+      display: inline-block;
+      width: .6em;
+      height: 1.1em;
+      vertical-align: text-bottom;
+      background: var(--accent);
+      animation: caret-fill 1s step-end infinite;
+    }
+
+    @keyframes caret-fill {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    /* ---------- AI orb ---------- */
+    .k-orb-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 1px solid var(--accent);
+      animation: pulse-ring 3.6s ease-out infinite;
+      animation-delay: calc(var(--i) * 1.2s);
+    }
+
+    .k-orb-dash {
+      position: absolute;
+      inset: 14%;
+      border-radius: 9999px;
+      border: 1px dashed var(--muted);
+      opacity: .6;
+      animation: spin 26s linear infinite;
+    }
+
+    .k-orb-dash-rev {
+      position: absolute;
+      inset: 26%;
+      border-radius: 9999px;
+      border: 1px dotted var(--accent);
+      opacity: .7;
+      animation: spin 14s linear infinite reverse;
+    }
+
+    .k-orb-core {
+      position: absolute;
+      inset: 38%;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 40% 35%, #FFE0A0, var(--accent) 45%, rgba(255, 176, 32, .0) 72%);
+      filter: blur(1px);
+      animation: breathe 3s ease-in-out infinite;
+    }
+
+    .k-cmd {
+      display: block;
+      width: 15ch;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid var(--accent);
+      animation: typeloop 7s steps(15, end) infinite, caret .8s step-end infinite;
+    }
+
+    .k-arrow {
+      display: inline-block;
+      animation: nudge 1.6s ease-in-out infinite;
+    }
+
+    .k-float {
+      animation: float 5s ease-in-out infinite;
+    }
+
+
+    /* ---------- Tech slider (CSS only) ---------- */
+    .k-slider {
+      position: relative;
+      background: var(--surface-deep);
+      border: 1px solid var(--line);
+    }
+
+    .k-slides {
+      display: flex;
+      width: 1200%;
+      animation: slides 33s ease-in-out infinite;
+    }
+
+    .k-slide {
+      flex: 0 0 calc(100% / 12);
+      min-width: 0;
+      min-height: 18rem;
+      display: flex;
+      align-items: center;
+      padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 3.5rem) 4.5rem;
+    }
+
+    .k-slide-h {
+      margin: .75rem 0 0;
+      font-size: clamp(2.6rem, 10vw, 7rem);
+      font-weight: 800;
+      line-height: .95;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
+    }
+
+    .k-dots {
+      position: absolute;
+      left: clamp(1.25rem, 5vw, 3.5rem);
+      bottom: 1.4rem;
+      display: flex;
+      gap: 6px;
+    }
+
+    .k-dots i {
+      display: block;
+      height: 4px;
+      width: 10px;
+      border-radius: 9999px;
+      background: var(--line);
+      animation: dot 33s linear infinite;
+      animation-delay: calc(var(--i) * 3s);
+    }
+
+    .k-prog {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: var(--line);
+    }
+
+    .k-prog i {
+      display: block;
+      height: 100%;
+      background: var(--accent);
+      transform-origin: left;
+      animation: prog 3s linear infinite;
+    }
+
+    .k-slider:hover .k-slides,
+    .k-slider:hover .k-dots i,
+    .k-slider:hover .k-prog i {
+      animation-play-state: paused;
+    }
+
+    @keyframes slides {
+
+      0.00%,
+      6.80% {
+        transform: translateX(0.000%);
+      }
+
+      9.09%,
+      15.89% {
+        transform: translateX(-8.333%);
+      }
+
+      18.18%,
+      24.98% {
+        transform: translateX(-16.667%);
+      }
+
+      27.27%,
+      34.07% {
+        transform: translateX(-25.000%);
+      }
+
+      36.36%,
+      43.16% {
+        transform: translateX(-33.333%);
+      }
+
+      45.45%,
+      52.25% {
+        transform: translateX(-41.667%);
+      }
+
+      54.55%,
+      61.35% {
+        transform: translateX(-50.000%);
+      }
+
+      63.64%,
+      70.44% {
+        transform: translateX(-58.333%);
+      }
+
+      72.73%,
+      79.53% {
+        transform: translateX(-66.667%);
+      }
+
+      81.82%,
+      88.62% {
+        transform: translateX(-75.000%);
+      }
+
+      90.91%,
+      97.71% {
+        transform: translateX(-83.333%);
+      }
+
+      100% {
+        transform: translateX(-91.667%);
+      }
+    }
+
+    @keyframes dot {
+
+      0%,
+      8.5% {
+        background: var(--accent);
+        width: 26px;
+      }
+
+      9.1%,
+      100% {
+        background: var(--line);
+        width: 10px;
+      }
+    }
+
+    @keyframes prog {
+      from {
+        transform: scaleX(0);
+      }
+
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    /* ---------- Reduced motion ---------- */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .k-slider {
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+      }
+
+      .k-slide {
+        scroll-snap-align: start;
+      }
+
+      .k-dots,
+      .k-prog {
+        display: none;
+      }
+    }
+  </style>
+
+  <div class="overflow-x-clip">
+
+    <!-- Top bar -->
+    <header class="k-gutter">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 py-5">
+        <a href="#top" class="k-mono text-sm tracking-widest k-fg no-underline">rohit<span
+            class="k-accent">.</span>sharma</a>
+        <nav class="k-mono flex flex-wrap gap-x-5 gap-y-1 text-xs uppercase tracking-widest k-muted"
+          aria-label="Sections">
+          <a class="no-underline hover:text-white" href="#education">Education</a>
+          <a class="no-underline hover:text-white" href="#tech">Tech</a>
+          <a class="no-underline hover:text-white" href="#security">Security</a>
+          <a class="no-underline hover:text-white" href="#ai">AI</a>
+          <a class="no-underline hover:text-white" href="#mindset">Mindset</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="top" class="k-gutter relative">
+      <div class="k-grid-bg absolute inset-0"></div>
+      <div class="relative mx-auto grid max-w-6xl items-center gap-14 py-12 md:py-20 lg:grid-cols-[1.15fr_.85fr]">
+        <div class="min-w-0">
+          <p class="k-eyebrow k-rise" style="--d:0ms">Hi, I'm</p>
+          <h1 class="mt-4 text-[clamp(3.25rem,13vw,8.5rem)] font-extrabold leading-[.92] tracking-[-0.035em]"
+            aria-label="Rohit Sharma">
+            <span class="block" aria-hidden="true"><span class="k-ltr" style="--i:0">R</span><span class="k-ltr"
+                style="--i:1">o</span><span class="k-ltr" style="--i:2">h</span><span class="k-ltr"
+                style="--i:3">i</span><span class="k-ltr" style="--i:4">t</span></span>
+            <span class="k-accent block" aria-hidden="true"><span class="k-ltr" style="--i:5">S</span><span
+                class="k-ltr" style="--i:6">h</span><span class="k-ltr" style="--i:7">a</span><span class="k-ltr"
+                style="--i:8">r</span><span class="k-ltr" style="--i:9">m</span><span class="k-ltr"
+                style="--i:10">a</span></span>
+          </h1>
+          <p class="k-mono k-typed mt-7 text-[clamp(.78rem,3.4vw,1rem)] k-fg">Cyber Security Engineer in the making</p>
+          <p class="k-rise mt-6 max-w-xl text-lg k-muted" style="--d:1100ms">I learn something new every single day. I
+            build projects, break down how systems work, and aim to protect them.</p>
+          <ul class="k-rise k-mono mt-8 flex flex-wrap gap-2 text-xs" style="--d:1300ms">
+            <li class="k-surface k-line-b border px-3 py-2 k-fg">B.Tech CSE, Cyber Security</li>
+            <li class="k-surface k-line-b border px-3 py-2 k-fg">Technocrats Institute of Technology Excellence</li>
+            <li class="k-surface k-line-b border px-3 py-2 k-fg">Bhopal, Madhya Pradesh</li>
+          </ul>
+        </div>
+
+        <div class="k-rise min-w-0" style="--d:500ms">
+          <div class="k-radar relative mx-auto aspect-square w-full max-w-[420px]" role="img"
+            aria-label="Animated radar sweeping over Linux, Networks, Web apps and Virtual machines, the areas of security I study">
+            <div class="k-line-b absolute inset-0 rounded-full border"></div>
+            <div class="k-line-b absolute rounded-full border" style="inset:16%"></div>
+            <div class="k-line-b absolute rounded-full border" style="inset:32%"></div>
+            <div class="k-line-b absolute rounded-full border" style="inset:46%"></div>
+            <div class="k-cross absolute inset-0 rounded-full"></div>
+            <div class="k-sweep absolute inset-0 rounded-full"></div>
+            <span class="k-blip" style="left:62%;top:24%;--t:.34s"><i></i><b class="font-medium">Linux</b></span>
+            <span class="k-blip" style="left:64%;top:64%;--t:1.88s"><i></i><b class="font-medium">Web apps</b></span>
+            <span class="k-blip" style="left:34%;top:74%;--t:2.97s"><i></i><b class="font-medium">VMs</b></span>
+            <span class="k-blip" style="left:22%;top:40%;--t:4.03s"><i></i><b class="font-medium">Networks</b></span>
+            <span class="absolute left-1/2 top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full"
+              style="background:var(--fg)"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech slider -->
+    <section class="k-gutter" aria-label="Technologies I work with and study">
+      <div class="mx-auto max-w-6xl pb-6 pt-4 md:pb-10">
+        <div class="k-slider overflow-hidden rounded-xl">
+          <div class="k-slides">
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Web</p>
+                <h3 class="k-slide-h">HTML</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Building website structures.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Web</p>
+                <h3 class="k-slide-h">CSS</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Designing and styling websites.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Web</p>
+                <h3 class="k-slide-h">JavaScript</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Making websites interactive.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Language</p>
+                <h3 class="k-slide-h">C++</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Learning programming logic and problem-solving.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Web</p>
+                <h3 class="k-slide-h">Frontend</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Creating user-friendly interfaces.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Web</p>
+                <h3 class="k-slide-h">Backend</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Currently exploring and learning server-side development.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Security</p>
+                <h3 class="k-slide-h">Cyber Security</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Understanding networks, systems, vulnerabilities, and security
+                  concepts.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Security</p>
+                <h3 class="k-slide-h">Linux</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">One of my core cyber security interests.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Security</p>
+                <h3 class="k-slide-h">Ethical Hacking</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Understanding how hackers think, in authorized environments.
+                </p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Security</p>
+                <h3 class="k-slide-h">Network Security</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">How networks communicate, and how to protect them.</p>
+              </div>
+            </article>
+            <article class="k-slide">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Future</p>
+                <h3 class="k-slide-h">AI</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">My long-term dream: building my own Jarvis.</p>
+              </div>
+            </article>
+            <article class="k-slide" aria-hidden="true">
+              <div class="min-w-0">
+                <p class="k-mono text-xs uppercase tracking-[.22em] k-accent">Web</p>
+                <h3 class="k-slide-h">HTML</h3>
+                <p class="mt-3 max-w-xl text-lg k-muted">Building website structures.</p>
+              </div>
+            </article>
+          </div>
+          <div class="k-dots" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i
+              style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i
+              style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i></div>
+          <div class="k-prog" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="k-gutter">
+      <div class="mx-auto grid max-w-6xl gap-10 py-20 md:py-28 lg:grid-cols-2 lg:gap-20">
+        <div class="reveal min-w-0">
+          <p class="k-eyebrow">About</p>
+          <h2 class="mt-5 text-balance text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">Curious,
+            ambitious, and self-motivated.</h2>
+        </div>
+        <div class="reveal min-w-0 space-y-5 text-lg k-muted">
+          <p>I always want to explore new technologies, understand how things work, and improve my skills. Academic
+            knowledge is only the start for me.</p>
+          <p>I want practical experience. I build real-world projects, solve problems, and work towards creating
+            something meaningful through technology.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="k-gutter k-surface">
+      <div class="mx-auto max-w-6xl py-20 md:py-28">
+        <div class="reveal">
+          <p class="k-eyebrow">Education</p>
+          <h2 class="mt-5 max-w-2xl text-balance text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">From
+            Head Boy to B.Tech.</h2>
+        </div>
+
+        <div class="relative mt-14 grid max-w-3xl gap-12 pl-8 md:pl-12">
+          <span class="k-tl-line" aria-hidden="true"></span>
+
+          <div class="reveal relative min-w-0">
+            <span class="k-node -left-8 md:-left-12" aria-hidden="true"></span>
+            <p class="k-mono text-xs uppercase tracking-widest k-accent">School</p>
+            <h3 class="mt-1 text-2xl font-semibold">Santhomas School, Ashoknagar</h3>
+            <p class="mt-3 k-muted">I took on responsibilities and joined leadership activities. I was part of Green
+              House leadership and the school cabinet, and I served as Head Boy. That taught me teamwork, communication,
+              responsibility, and leadership.</p>
+          </div>
+
+          <div class="reveal relative min-w-0">
+            <span class="k-node -left-8 md:-left-12" aria-hidden="true"></span>
+            <p class="k-mono text-xs uppercase tracking-widest k-accent">Class 12</p>
+            <h3 class="mt-1 text-2xl font-semibold">Physics, Chemistry, Mathematics, English, Physical Education</h3>
+            <p class="mt-3 k-muted">I have always been interested in computers and technology, so I chose engineering.
+            </p>
+          </div>
+
+          <div class="reveal relative min-w-0">
+            <span class="k-node k-node-now -left-8 md:-left-12" aria-hidden="true"></span>
+            <p class="k-mono text-xs uppercase tracking-widest k-accent">Now</p>
+            <h3 class="mt-1 text-2xl font-semibold">B.Tech, Computer Science and Engineering (Cyber Security)</h3>
+            <p class="k-mono mt-1 text-sm k-fg">Technocrats Institute of Technology Excellence, Bhopal</p>
+            <p class="mt-3 k-muted">I am building my technical knowledge and the skills that will help me grow in the IT
+              industry.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech -->
+    <section id="tech" class="k-gutter">
+      <div class="mx-auto max-w-6xl py-20 md:py-28">
+        <div class="reveal">
+          <p class="k-eyebrow">Technical journey</p>
+          <h2 class="mt-5 max-w-3xl text-balance text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">I
+            wanted to know how websites and software actually work.</h2>
+        </div>
+
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="k-card reveal min-w-0 rounded-xl p-6">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-3xl font-extrabold tracking-tight">HTML</h3>
+            <p class="mt-2 k-muted">Building website structures.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-3xl font-extrabold tracking-tight">CSS</h3>
+            <p class="mt-2 k-muted">Designing and styling websites.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-3xl font-extrabold tracking-tight">JavaScript</h3>
+            <p class="mt-2 k-muted">Making websites interactive.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-3xl font-extrabold tracking-tight">C++</h3>
+            <p class="mt-2 k-muted">Learning programming logic and problem-solving.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-3xl font-extrabold tracking-tight">Frontend</h3>
+            <p class="mt-2 k-muted">Creating user-friendly interfaces.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6">
+            <span class="k-bar"></span>
+            <div class="mt-5 flex flex-wrap items-center gap-3">
+              <h3 class="text-3xl font-extrabold tracking-tight">Backend</h3>
+              <span class="k-mono border px-2 py-0.5 text-[10px] uppercase tracking-widest k-accent"
+                style="border-color:var(--accent)">exploring</span>
+            </div>
+            <p class="mt-2 k-muted">Learning server-side development.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6 sm:col-span-2 lg:col-span-3">
+            <span class="k-bar"></span>
+            <div class="mt-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
+              <h3 class="text-3xl font-extrabold tracking-tight">Cyber Security</h3>
+              <p class="min-w-0 max-w-xl k-muted">Understanding networks, systems, vulnerabilities, and security
+                concepts. <a class="k-accent underline underline-offset-4" href="#security">See my focus areas</a></p>
+            </div>
+          </article>
+        </div>
+
+        <blockquote class="reveal mt-16 max-w-3xl text-balance text-2xl font-semibold leading-snug md:text-4xl">
+          I don't believe in just collecting certificates. I want to build projects and <span
+            class="k-accent">understand concepts deeply.</span>
+        </blockquote>
+        <p class="k-mono reveal mt-5 text-sm k-muted">Becoming a good developer takes consistency, patience, and
+          practice.</p>
+      </div>
+    </section>
+
+    <!-- Cyber security -->
+    <section id="security" class="k-gutter k-surface">
+      <div class="mx-auto max-w-6xl py-20 md:py-28">
+        <div class="reveal">
+          <p class="k-eyebrow">Cyber security</p>
+          <h2 class="mt-5 max-w-3xl text-balance text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
+            Understand the attack. Build the defense.</h2>
+          <p class="mt-6 max-w-2xl text-lg k-muted">I want to understand how hackers think, how cyberattacks happen, how
+            networks communicate, and how we can protect systems, websites, servers, and sensitive information.</p>
+        </div>
+
+        <div class="mt-14 grid gap-8 lg:grid-cols-2 lg:gap-12">
+          <div class="reveal min-w-0">
+            <div class="k-term overflow-hidden rounded-md">
+              <div class="k-line-b flex items-center gap-2 border-b px-4 py-3">
+                <span class="h-2.5 w-2.5 rounded-full" style="background:var(--line)"></span>
+                <span class="h-2.5 w-2.5 rounded-full" style="background:var(--line)"></span>
+                <span class="h-2.5 w-2.5 rounded-full" style="background:var(--accent)"></span>
+                <span class="k-mono ml-3 text-xs k-muted">lab@vm: ~</span>
+              </div>
+              <div class="k-mono min-h-[15rem] space-y-2 overflow-x-auto p-5 text-[13px] leading-relaxed">
+                <p class="k-ln whitespace-pre-wrap break-words" style="--i:0"><span class="k-accent">$</span> whoami</p>
+                <p class="k-ln k-muted" style="--i:1">rohit</p>
+                <p class="k-ln whitespace-pre-wrap break-words" style="--i:2"><span class="k-accent">$</span> ping -c 1
+                  lab.local</p>
+                <p class="k-ln k-muted whitespace-pre-wrap break-words" style="--i:3">64 bytes from lab.local: time=0.4
+                  ms</p>
+                <p class="k-ln whitespace-pre-wrap break-words" style="--i:4"><span class="k-accent">$</span> echo
+                  "defend what you understand"</p>
+                <p class="k-ln k-muted" style="--i:5">defend what you understand</p>
+                <p><span class="k-accent">$</span> <span class="k-cursor"></span></p>
+              </div>
+            </div>
+            <p class="k-mono mt-3 text-xs k-muted">An illustration of a practice session in an authorized lab.</p>
+          </div>
+
+          <div class="min-w-0">
+            <h3 class="reveal k-mono text-xs uppercase tracking-[.22em] k-muted">Areas I'm interested in</h3>
+            <ul class="reveal mt-4 flex flex-wrap gap-2 text-sm">
+              <li class="k-chip k-fg px-4 py-2" style="--i:0">Ethical Hacking</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:1">Network Security</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:2">Web Application Security</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:3">Linux</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:4">Virtual Machines</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:5">System Security</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:6">Vulnerability Assessment</li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:7">Cyber Threat Analysis</li>
+            </ul>
+
+            <div class="reveal mt-10 grid gap-4 sm:grid-cols-2">
+              <div class="k-line-b border p-5" style="background:var(--surface-deep)">
+                <p class="k-mono text-xs uppercase tracking-widest k-accent">Offense</p>
+                <p class="mt-2 text-sm k-muted">Offensive security concepts, learned only in authorized environments.
+                </p>
+              </div>
+              <div class="k-line-b border p-5" style="background:var(--surface-deep)">
+                <p class="k-mono text-xs uppercase tracking-widest k-accent">Defense</p>
+                <p class="mt-2 text-sm k-muted">Defensive techniques, so I can understand threats and build better
+                  protection systems.</p>
+              </div>
+            </div>
+
+            <p class="reveal mt-8 text-xl font-semibold leading-snug">My goal: become a skilled Cyber Security Engineer
+              who helps organizations protect their digital infrastructure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI -->
+    <section id="ai" class="k-gutter">
+      <div class="mx-auto grid max-w-6xl items-center gap-14 py-20 md:py-28 lg:grid-cols-[.8fr_1.2fr] lg:gap-20">
+        <div class="reveal min-w-0">
+          <div class="k-orb relative mx-auto aspect-square w-full max-w-[340px]" role="img"
+            aria-label="Pulsing orb representing a future AI assistant">
+            <span class="k-orb-ring" style="--i:0"></span>
+            <span class="k-orb-ring" style="--i:1"></span>
+            <span class="k-orb-ring" style="--i:2"></span>
+            <span class="k-orb-dash"></span>
+            <span class="k-orb-dash-rev"></span>
+            <span class="k-orb-core"></span>
+          </div>
+        </div>
+
+        <div class="min-w-0">
+          <div class="reveal">
+            <p class="k-eyebrow">AI and technology</p>
+            <h2 class="mt-5 text-balance text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">One day, my
+              own Jarvis.</h2>
+            <p class="mt-6 max-w-2xl text-lg k-muted">Beyond development and cyber security, I'm fascinated by
+              Artificial Intelligence. My long-term dream is an AI assistant inspired by Jarvis, an intelligent system
+              that works with my PC and makes everyday computer operations smarter.</p>
+          </div>
+
+          <div class="reveal k-term k-mono mt-8 inline-flex max-w-full items-center gap-3 rounded-md px-4 py-3 text-sm">
+            <span class="k-accent">jarvis&gt;</span>
+            <span class="k-cmd k-fg">open my project</span>
+            <span class="k-muted hidden text-[10px] uppercase tracking-widest sm:inline">concept</span>
+          </div>
+
+          <ul class="reveal mt-8 grid gap-3 sm:grid-cols-2">
+            <li class="k-line-b flex items-center gap-3 border-b pb-3"><span class="k-arrow k-accent"
+                aria-hidden="true">&rarr;</span>Interact with my PC</li>
+            <li class="k-line-b flex items-center gap-3 border-b pb-3"><span class="k-arrow k-accent" aria-hidden="true"
+                style="animation-delay:.2s">&rarr;</span>Understand commands</li>
+            <li class="k-line-b flex items-center gap-3 border-b pb-3"><span class="k-arrow k-accent" aria-hidden="true"
+                style="animation-delay:.4s">&rarr;</span>Automate tasks</li>
+            <li class="k-line-b flex items-center gap-3 border-b pb-3"><span class="k-arrow k-accent" aria-hidden="true"
+                style="animation-delay:.6s">&rarr;</span>Make daily operations smarter</li>
+          </ul>
+
+          <div class="reveal mt-10">
+            <p class="k-mono text-xs uppercase tracking-[.22em] k-muted">How I get there</p>
+            <ol class="k-mono mt-4 flex flex-wrap items-center gap-x-3 gap-y-3 text-sm">
+              <li class="k-chip k-fg px-4 py-2" style="--i:0">Programming</li>
+              <li class="k-accent" aria-hidden="true"><span class="k-arrow">&rarr;</span></li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:1">AI</li>
+              <li class="k-accent" aria-hidden="true"><span class="k-arrow">&rarr;</span></li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:2">Backend</li>
+              <li class="k-accent" aria-hidden="true"><span class="k-arrow">&rarr;</span></li>
+              <li class="k-chip k-fg px-4 py-2" style="--i:3">System integration</li>
+            </ol>
+            <p class="mt-5 max-w-2xl k-muted">It's a big project. If I keep learning, I can work towards it one step at
+              a time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mindset -->
+    <section id="mindset" class="k-gutter k-surface">
+      <div class="mx-auto max-w-6xl py-20 md:py-28">
+        <div class="reveal">
+          <p class="k-eyebrow">Mindset</p>
+          <h2 class="mt-5 max-w-3xl text-balance text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">Five
+            words for how I work.</h2>
+        </div>
+
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
+          <article class="k-card reveal min-w-0 rounded-xl p-6 lg:col-span-2" style="background-color:var(--bg)">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-2xl font-extrabold">Curious</h3>
+            <p class="mt-2 k-muted">I always want to understand something new.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6 lg:col-span-2" style="background-color:var(--bg)">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-2xl font-extrabold">Learner</h3>
+            <p class="mt-2 k-muted">I enjoy learning new technologies and improving myself.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6 lg:col-span-2" style="background-color:var(--bg)">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-2xl font-extrabold">Ambitious</h3>
+            <p class="mt-2 k-muted">I have big goals and want to achieve something meaningful.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6 lg:col-span-3" style="background-color:var(--bg)">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-2xl font-extrabold">Practical thinker</h3>
+            <p class="mt-2 k-muted">I prefer understanding things through examples and real-world implementation.</p>
+          </article>
+          <article class="k-card reveal min-w-0 rounded-xl p-6 sm:col-span-2 lg:col-span-3"
+            style="background-color:var(--bg)">
+            <span class="k-bar"></span>
+            <h3 class="mt-5 text-2xl font-extrabold">Team player</h3>
+            <p class="mt-2 k-muted">I believe in listening to others and sharing responsibilities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="k-gutter">
+      <div class="mx-auto flex max-w-6xl flex-col gap-6 py-20 md:py-28">
+        <p class="reveal k-float text-[clamp(2.5rem,9vw,6.5rem)] font-extrabold leading-none tracking-[-0.03em]">Still
+          learning<span class="k-accent">.</span></p>
+        <p class="reveal max-w-xl text-lg k-muted">Consistency, patience, and practice. One project at a time.</p>
+        <p class="k-mono k-line-b mt-6 border-t pt-6 text-xs k-muted">Rohit Sharma, Bhopal. All motion on this page is
+          CSS, no JavaScript.</p>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+
+</html>
